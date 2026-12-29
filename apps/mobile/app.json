@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "VOLTRIX",
+    "slug": "voltrix",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#071321",
+      "resizeMode": "contain"
+    },
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#071321" },
+      "package": "uz.voltrix.app"
+    }
+  }
+}
